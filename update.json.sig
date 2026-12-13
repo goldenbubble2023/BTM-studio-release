@@ -1,5 +1,5 @@
 {
   "keyId": "btm-1",
   "alg": "ed25519",
-  "sig": "AnHx21IRP7ajBjNYCWW15LrCoqQ4UxJe9FyLpx4qWJK5UWfQMZos/Z6wKpFoAGUgAAx0tm5UvCjAH6wF+7voAQ=="
+  "sig": "Ij3ES6EE8HMvR2cj2BJSeb0hzhF9u4LR3jS96L68QmSDiq5+Q5PFO3c7jt4vIsEH6yArfx2m5t8gZ+eS5KLxDQ=="
 }
