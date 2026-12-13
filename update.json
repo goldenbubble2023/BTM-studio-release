@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "github",
-  "version": "0.1.5",
-  "releasedAt": "2026-12-13T14:52:10Z",
-  "notes": "版本 v0.1.5",
+  "version": "0.1.6",
+  "releasedAt": "2026-12-13T16:36:54Z",
+  "notes": "版本 v0.1.6",
   "assets": {
     "nsis": {
-      "url": "https://github.com/goldenbubble2023/BTM-studio-release/releases/download/v0.1.5/BTMStudio-Setup-0.1.5.exe",
-      "size": 502116896,
-      "sha256": "07b714ec92cc48bb73d6a62fac9041c7ace8728672d76bfbc011198244b43300"
+      "url": "https://github.com/goldenbubble2023/BTM-studio-release/releases/download/v0.1.6/BTMStudio-Setup-0.1.6.exe",
+      "size": 502129824,
+      "sha256": "66f4420aecf66e1affd220cc306b046082827ed1c1ffa92281a08a35d33e465a"
     },
     "zip": {
-      "url": "https://github.com/goldenbubble2023/BTM-studio-release/releases/download/v0.1.5/BTMStudio-0.1.5-win.zip",
-      "size": 639821389,
-      "sha256": "1300ff4884f23f2d3379b277bcf54c4bb324569ae28f958febf93bcac8650db3"
+      "url": "https://github.com/goldenbubble2023/BTM-studio-release/releases/download/v0.1.6/BTMStudio-0.1.6-win.zip",
+      "size": 639839392,
+      "sha256": "f50b8fe5144ec6d17f45a0c72c130b6f8cc3899598521c73ab998bb4c5ceede5"
     }
   }
 }
